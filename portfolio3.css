@@ -311,8 +311,9 @@ button>a {
 
 
 @media (max-width: 1024px) {
+    
     .section-hero {
-        max-width: 90%;
+        max-width: 100%;
         gap: 30px;
     }
 
